@@ -53,7 +53,7 @@ IFNULL([Brand], "Unknown Brand")
 - Product IDs P0000 and P0201 were investigated as unmatched IDs. Retaining unknown categories prevents their revenue from being lost in the analysis.
 
 ## Dashboard Preview
-![Chocolate Sales Performance Dashboard](Output%20screenshots/Chocolate_Sales_Dashboard.png)
+![Chocolate Sales Performance Dashboard](Chocolate_Sales_Dashboard.png)
 
 ## Project Files
 - `Chocolate_Sales_Dashboard.twbx` — Tableau packaged workbook.
